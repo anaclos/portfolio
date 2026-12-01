@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ana · Portfolio</title>
+  <meta name="description" content="Ana's portfolio: industrial technical support and software projects in C# / .NET." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="#top">Ana<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About me</a></li>
+        <li><a href="#work">My work</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button class="theme-toggle" id="themeToggle" aria-label="Switch between light and dark theme">◐</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob b1"></span>
+        <span class="blob b2"></span>
+        <span class="blob b3"></span>
+        <span class="sym s1">{ }</span>
+        <span class="sym s2">&lt;/&gt;</span>
+        <span class="sym s3">;</span>
+        <span class="sym s4">#</span>
+        <span class="sym s5">( )</span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Hi, I'm</p>
+          <h1 id="hero-title">Ana</h1>
+          <p class="hero-role">Technical Support Coordinator <span class="muted">·</span> Programmer</p>
+          <p class="hero-lead">
+            I work in the industrial world —RFID, printers, PLCs and communications— and I keep
+            learning to program, one project at a time.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="assets/Ana_CV.pdf" download>⬇ Download Resume</a>
+            <a class="btn btn-ghost" href="#work">See my work</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="My journey through programming languages">
+          <h2 class="card-title">My journey</h2>
+          <ol class="path">
+            <li><strong>C++</strong><span>projects and teaching</span></li>
+            <li><strong>Java</strong><span>projects and teaching</span></li>
+            <li><strong>PHP</strong><span>web projects</span></li>
+            <li class="now"><strong>C#</strong><span>today, following the academy's path</span></li>
+          </ol>
+          <p class="joke-sub">Error 404: "Too late to learn" not found.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="section-title">About me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm an engineer with a background in information systems and electronics. I coordinate
+              a technical support team that serves enterprise clients with RFID systems, industrial
+              printers, OPC server communication and automation equipment.
+            </p>
+            <p>
+              I've worked on projects in C++, Java and PHP, and I've taught C++ and Java. Today I follow the path of
+              <a href="https://thecsharpacademy.com" target="_blank" rel="noopener">The C# Academy</a>.
+            </p>
+            <p>
+              My day-to-day work taught me to diagnose real-world problems (TCP connections, logs,
+              system migrations) and to document them clearly.
+            </p>
+          </div>
+          <div class="about-skills">
+            <h3>Technologies and areas</h3>
+            <ul class="chips" id="skills"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section section-alt" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <h2 id="work-title" class="section-title">My work</h2>
+        <p class="section-lead">Projects I've been working on.</p>
+        <div class="cards" id="projects"></div>
+        <p class="more">
+          <a class="btn btn-ghost" id="githubAll" href="#" target="_blank" rel="noopener">See all on GitHub →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container narrow">
+        <h2 id="contact-title" class="section-title">Contact</h2>
+        <p class="section-lead">You can find me on GitHub and LinkedIn. My native language is Spanish.</p>
+        <ul class="contact-list" id="contactList"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ana. Built with HTML, CSS and JavaScript.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
