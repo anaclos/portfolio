@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var data = window.PORTFOLIO;
+  var data = PORTFOLIO;
   var $ = function (sel) { return document.querySelector(sel); };
 
   /* ---------- Render: skills ---------- */
