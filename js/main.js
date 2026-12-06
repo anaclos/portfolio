@@ -86,19 +86,5 @@
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") setNav(false);
   });
-
-  /* ---------- Theme (claro/oscuro) ---------- */
-  var root = document.documentElement;
-  var saved = null;
-  try { saved = localStorage.getItem("theme"); } catch (e) { /* storage no disponible */ }
-  if (saved) root.setAttribute("data-theme", saved);
-
-  $("#themeToggle").addEventListener("click", function () {
-    var current = root.getAttribute("data-theme") ||
-      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-    var next = current === "dark" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    try { localStorage.setItem("theme", next); } catch (e) { /* ignorar */ }
-  });
   
 })();
