@@ -100,18 +100,5 @@
     root.setAttribute("data-theme", next);
     try { localStorage.setItem("theme", next); } catch (e) { /* ignorar */ }
   });
-
-  /* ---------- Reveal on scroll ---------- */
-  var targets = document.querySelectorAll(".section, .card");
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) {
-          en.target.classList.add("visible");
-          io.unobserve(en.target);
-        }
-      });
-    }, { threshold: 0.1 });
-    targets.forEach(function (t) { t.classList.add("reveal"); io.observe(t); });
-  }
+  
 })();
